@@ -1,3 +1,5 @@
+![BRAINFRAME](brainframe-banner-magenta.png)
+
 # Moved
 
 This repository is the **old** LITE tree. It is not BrainFrame OS and it is not the current wrapper.
